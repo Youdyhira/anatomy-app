@@ -56,10 +56,6 @@ input{font-family:inherit}
 }
 .title-stage::before{bottom:5.5%;width:min(62%,360px);height:54px;background:rgba(20,30,40,.06)}
 .title-stage::after{bottom:3.5%;width:min(76%,440px);height:72px;border-color:var(--accent);opacity:.28}
-.title-model-label{
-  position:absolute;left:50%;bottom:0;transform:translateX(-50%);
-  margin:0;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--muted);white-space:nowrap;
-}
 .title-copy{max-width:520px}
 .title-label{margin:0 0 12px;font-size:14px;font-weight:700;color:var(--accent)}
 .title-name{
@@ -88,7 +84,6 @@ input{font-family:inherit}
   .title-stage{height:clamp(240px,38dvh,380px);min-height:0}
   .title-stage::before{bottom:7%;width:58%;height:38px}
   .title-stage::after{bottom:4.5%;width:72%;height:52px}
-  .title-model-label{bottom:0}
   .title-copy{max-width:none}
   .title-label{margin-bottom:7px;font-size:12.5px}
   .title-name{font-size:clamp(39px,11vw,54px)}
@@ -350,7 +345,6 @@ input{font-family:inherit}
   <div class="title-layout">
     <div class="title-stage" aria-hidden="true">
       <div id="titleCanvasWrap"></div>
-      <p class="title-model-label">LIGHTWEIGHT MODEL</p>
     </div>
     <div class="title-copy">
       <p class="title-label">触って学ぶ、3D解剖図鑑</p>
@@ -362,7 +356,7 @@ input{font-family:inherit}
         <div><b>3D</b><span>実測モデル</span></div>
       </div>
       <button class="title-start" id="btnStart" type="button"><span>解剖をはじめる</span><span aria-hidden="true">→</span></button>
-      <p class="title-status" id="titleStatus" role="status">軽量モデルを準備しています…</p>
+      <p class="title-status" id="titleStatus" role="status">モデルを準備しています…</p>
       <p class="title-note">ドラッグで回転 · 部位をタップすると名前と働きが出ます</p>
     </div>
   </div>
@@ -951,7 +945,7 @@ function initTitleScreen() {
     $("titleStatus").textContent = "本体データを読み込んでいます…";
   } catch (e) {
     console.warn("title model failed", e);
-    $("titleStatus").textContent = "軽量モデルを表示できませんでした。そのまま始められます。";
+    $("titleStatus").textContent = "モデルを表示できませんでした。そのまま始められます。";
   }
 }
 function dismissTitle() {
