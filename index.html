@@ -306,7 +306,7 @@ input{font-family:inherit}
     <footer class="about">
       <details>
       <summary>このアプリについて</summary>
-      <p>3Dの形は、Anatria3Dの男性アトラス（BodyParts3D / Z-Anatomy由来の実測3Dデータ）です。マニフェスト（3,478部位・12系統）と骨格の3Dファイルはアプリに同梱していて、端末の中で読み込みます。ほかの系統の3Dファイル（Draco圧縮glTF）は、タブを選んだときにGitHubの原本から取得します（同梱ファイルが読めない場合の予備取得も同じ原本です）。</p>
+      <p>3Dの形は、Anatria3Dの男性アトラス（BodyParts3D / Z-Anatomy由来の実測3Dデータ）です。マニフェスト（3,478部位・12系統）と骨格の3Dファイルはアプリに同梱していて、端末の中で読み込みます。骨格の同梱ファイルは圧縮を解いた状態にしてあるため、開いてすぐ表示されます。ほかの系統の3Dファイル（Draco圧縮glTF）は、タブを選んだときにGitHubの原本から取得します（同梱ファイルが読めない場合の予備取得も同じ原本です）。</p>
       <p>心臓・大脳・肺・腸などは、房室・葉・区分といった細かい部位に分かれて収録されています。マニフェストに同じ名前の部位が複数あるもの（筋の部位違いなど）は、一覧では1項目にまとめて表示し、3Dではその名前のメッシュをすべて光らせます。日本語名と解説は主要な部位のみで、それ以外は英語名とTA2ラテン語名で表示します。</p>
       <p>出典：BodyParts3D © DBCLS（CC BY 4.0）をもとにしたZ-Anatomy（CC BY-SA 4.0）。Anatria3D男性アトラスはCC BY-SA 4.0で公開されています。</p>
       <p>参考：<a href="https://github.com/Nurkan1/Anatria-3D" target="_blank" rel="noopener">Anatria3D（GitHub）</a> · <a href="https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/manifest.json" target="_blank" rel="noopener">manifest.json</a> · <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener">Z-Anatomy</a> · <a href="https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html" target="_blank" rel="noopener">BodyParts3D（DBCLS, CC BY 4.0）</a></p>
@@ -337,9 +337,10 @@ var ANATOMY_BASE = "assets/anatomy/";
 var ANATOMY_REMOTE = "https://raw.githubusercontent.com/Nurkan1/Anatria-3D/main/public/anatomy/";
 var MANIFEST_URL = ANATOMY_BASE + "manifest.json";
 var MANIFEST_REMOTE_URL = ANATOMY_REMOTE + "manifest.json";
-/* 同梱GLB内のメッシュ総数（組み立て進捗の分母。同梱ファイルの実測値） */
+/* Draco圧縮GLB内のメッシュ総数（組み立て進捗の分母。実測値）
+   ※ skeletal_male.glb は同梱版を非圧縮化済みのため Draco 復号は発生しない */
 var DECODE_EXPECTED = {
-  "skeletal_male.glb": 335, "muscular_male.glb": 1388, "cardiovascular_male.glb": 676,
+  "muscular_male.glb": 1388, "cardiovascular_male.glb": 676,
   "nervous_male.glb": 860, "articular_male.glb": 413, "regional_male.glb": 256,
   "lymphatic_male.glb": 163, "visceral_male.glb": 120, "digestive_male.glb": 75,
   "respiratory_male.glb": 35, "reproductive_male.glb": 14, "renal_male.glb": 8,
@@ -587,7 +588,10 @@ function ensureLoaders() {
   if (gltfLoader) return;
   dracoLoader = new THREE.DRACOLoader();
   dracoLoader.setDecoderPath("assets/draco/");
-  dracoLoader.preload();
+  /* preload() は呼ばない。同梱の骨格GLBは非圧縮化済みで Draco 不要であり、
+     デコーダーの初期化（WASM読み込み）は端末によっては固まる原因になる。
+     Draco が必要な系統（GitHubから取得する圧縮GLB）では、GLTFLoader 側が
+     必要になった時点で自動的に初期化する。 */
   gltfLoader = new THREE.GLTFLoader();
   gltfLoader.setDRACOLoader(dracoLoader);
 }
