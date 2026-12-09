@@ -4607,7 +4607,7 @@
       "ta2_latin": "Atlas (C1)",
       "name_en": "Atlas (C1)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Atlas (C1)",
       "path": [
         "Vertebral column",
@@ -4642,7 +4642,7 @@
       "ta2_latin": "Axis (C2)",
       "name_en": "Axis (C2)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Axis (C2)",
       "path": [
         "Vertebral column",
@@ -5795,7 +5795,7 @@
       "ta2_latin": "Calcaneus",
       "name_en": "Calcaneus (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Calcaneus.l",
       "path": [
         "Bones of lower limb",
@@ -5807,7 +5807,7 @@
       "ta2_latin": "Calcaneus",
       "name_en": "Calcaneus (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Calcaneus.r",
       "path": [
         "Bones of lower limb",
@@ -7478,7 +7478,7 @@
       "ta2_latin": "Cartilago alaris major",
       "name_en": "Major alar cartilage (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Major alar cartilage.l",
       "path": [
         "Axial skeleton"
@@ -7489,7 +7489,7 @@
       "ta2_latin": "Cartilago alaris major",
       "name_en": "Major alar cartilage (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Major alar cartilage.r",
       "path": [
         "Axial skeleton"
@@ -7500,7 +7500,7 @@
       "ta2_latin": "Cartilago arytenoidea",
       "name_en": "Arytenoid cartilage (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Arytenoid cartilage.l",
       "path": [
         "Axial skeleton"
@@ -7511,7 +7511,7 @@
       "ta2_latin": "Cartilago arytenoidea",
       "name_en": "Arytenoid cartilage (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Arytenoid cartilage.r",
       "path": [
         "Axial skeleton"
@@ -7522,7 +7522,7 @@
       "ta2_latin": "Cartilago corniculata",
       "name_en": "Corniculate cartilage (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Corniculate cartilage.l",
       "path": [
         "Axial skeleton"
@@ -7533,7 +7533,7 @@
       "ta2_latin": "Cartilago corniculata",
       "name_en": "Corniculate cartilage (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Corniculate cartilage.r",
       "path": [
         "Axial skeleton"
@@ -7544,7 +7544,7 @@
       "ta2_latin": "Cartilago costae decimae",
       "name_en": "Costal cartilage of tenth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of tenth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7556,7 +7556,7 @@
       "ta2_latin": "Cartilago costae decimae",
       "name_en": "Costal cartilage of tenth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of tenth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7568,7 +7568,7 @@
       "ta2_latin": "Cartilago costae octavae",
       "name_en": "Costal cartilage of eighth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of eighth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7580,7 +7580,7 @@
       "ta2_latin": "Cartilago costae octavae",
       "name_en": "Costal cartilage of eighth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of eighth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7592,7 +7592,7 @@
       "ta2_latin": "Cartilago costae primae",
       "name_en": "Costal cartilage of first rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of first rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7604,7 +7604,7 @@
       "ta2_latin": "Cartilago costae primae",
       "name_en": "Costal cartilage of first rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of first rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7616,7 +7616,7 @@
       "ta2_latin": "Cartilago costae quartae",
       "name_en": "Costal cartilage of fourth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of fourth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7628,7 +7628,7 @@
       "ta2_latin": "Cartilago costae quartae",
       "name_en": "Costal cartilage of fourth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of fourth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7640,7 +7640,7 @@
       "ta2_latin": "Cartilago costae quintae",
       "name_en": "Costal cartilage of fifth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of fifth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7652,7 +7652,7 @@
       "ta2_latin": "Cartilago costae quintae",
       "name_en": "Costal cartilage of fifth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of fifth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7664,7 +7664,7 @@
       "ta2_latin": "Cartilago costae secundae",
       "name_en": "Costal cartilage of second rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of second rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7676,7 +7676,7 @@
       "ta2_latin": "Cartilago costae secundae",
       "name_en": "Costal cartilage of second rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of second rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7688,7 +7688,7 @@
       "ta2_latin": "Cartilago costae septimae",
       "name_en": "Costal cartilage of seventh rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of seventh rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7700,7 +7700,7 @@
       "ta2_latin": "Cartilago costae septimae",
       "name_en": "Costal cartilage of seventh rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of seventh rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7712,7 +7712,7 @@
       "ta2_latin": "Cartilago costae sextae",
       "name_en": "Costal cartilage of sixth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of sixth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7724,7 +7724,7 @@
       "ta2_latin": "Cartilago costae sextae",
       "name_en": "Costal cartilage of sixth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of sixth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7736,7 +7736,7 @@
       "ta2_latin": "Cartilago costae tertiae",
       "name_en": "Costal cartilage of third rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of third rib.l",
       "path": [
         "Thoracic skeleton",
@@ -7748,7 +7748,7 @@
       "ta2_latin": "Cartilago costae tertiae",
       "name_en": "Costal cartilage of third rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of third rib.r",
       "path": [
         "Thoracic skeleton",
@@ -7760,7 +7760,7 @@
       "ta2_latin": "Cartilago cricoidea",
       "name_en": "Cricoid cartilage",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Cricoid cartilage",
       "path": [
         "Axial skeleton"
@@ -7771,7 +7771,7 @@
       "ta2_latin": "Cartilago septi nasi",
       "name_en": "Nasal septal cartilage",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nasal septal cartilage",
       "path": [
         "Axial skeleton"
@@ -7782,7 +7782,7 @@
       "ta2_latin": "Cartilago thyreoidea",
       "name_en": "Thyroid cartilage",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Thyroid cartilage",
       "path": [
         "Axial skeleton"
@@ -7853,7 +7853,7 @@
       "ta2_latin": "Cellulae anteriores ossis ethmoidei",
       "name_en": "Anterior cells of ethmoid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Anterior cells of ethmoid bone.l",
       "path": [
         "Skeletal system"
@@ -7864,7 +7864,7 @@
       "ta2_latin": "Cellulae anteriores ossis ethmoidei",
       "name_en": "Anterior cells of ethmoid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Anterior cells of ethmoid bone.r",
       "path": [
         "Skeletal system"
@@ -7875,7 +7875,7 @@
       "ta2_latin": "Cellulae mediae ossis ethmoidei",
       "name_en": "Middle cells of ethmoid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle cells of ethmoid bone.l",
       "path": [
         "Skeletal system"
@@ -7886,7 +7886,7 @@
       "ta2_latin": "Cellulae mediae ossis ethmoidei",
       "name_en": "Middle cells of ethmoid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle cells of ethmoid bone.r",
       "path": [
         "Skeletal system"
@@ -7897,7 +7897,7 @@
       "ta2_latin": "Cellulae posteriores ossis ethmoidei",
       "name_en": "Posterior cells of ethmoid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Posterior cells of ethmoid bone.l",
       "path": [
         "Skeletal system"
@@ -7908,7 +7908,7 @@
       "ta2_latin": "Cellulae posteriores ossis ethmoidei",
       "name_en": "Posterior cells of ethmoid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Posterior cells of ethmoid bone.r",
       "path": [
         "Skeletal system"
@@ -8023,7 +8023,7 @@
       "ta2_latin": "Clavicula",
       "name_en": "Clavicle (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Clavicle.l",
       "path": [
         "Bones of upper limb",
@@ -8035,7 +8035,7 @@
       "ta2_latin": "Clavicula",
       "name_en": "Clavicle (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Clavicle.r",
       "path": [
         "Bones of upper limb",
@@ -8262,7 +8262,7 @@
       "ta2_latin": "Concha nasalis inferior",
       "name_en": "Inferior nasal concha bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Inferior nasal concha bone.l",
       "path": [
         "Axial skeleton"
@@ -8273,7 +8273,7 @@
       "ta2_latin": "Concha nasalis inferior",
       "name_en": "Inferior nasal concha bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Inferior nasal concha bone.r",
       "path": [
         "Axial skeleton"
@@ -8580,7 +8580,7 @@
       "ta2_latin": "Corpus sterni",
       "name_en": "Body of sternum",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Body of sternum",
       "path": [
         "Thoracic skeleton",
@@ -8617,7 +8617,7 @@
       "ta2_latin": "Costa cartilago nonae costae",
       "name_en": "Costal cartilage of ninth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of ninth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -8629,7 +8629,7 @@
       "ta2_latin": "Costa cartilago nonae costae",
       "name_en": "Costal cartilage of ninth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Costal cartilage of ninth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -8641,7 +8641,7 @@
       "ta2_latin": "Costa prima",
       "name_en": "First rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First rib.l",
       "path": [
         "Thoracic skeleton",
@@ -8654,7 +8654,7 @@
       "ta2_latin": "Costa prima",
       "name_en": "First rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First rib.r",
       "path": [
         "Thoracic skeleton",
@@ -8667,7 +8667,7 @@
       "ta2_latin": "Costa secunda",
       "name_en": "Second rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second rib.l",
       "path": [
         "Thoracic skeleton",
@@ -8680,7 +8680,7 @@
       "ta2_latin": "Costa secunda",
       "name_en": "Second rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second rib.r",
       "path": [
         "Thoracic skeleton",
@@ -8813,7 +8813,7 @@
       "ta2_latin": "Decima costa",
       "name_en": "Tenth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Tenth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -8827,7 +8827,7 @@
       "ta2_latin": "Decima costa",
       "name_en": "Tenth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Tenth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -8854,7 +8854,7 @@
       "ta2_latin": "Dens caninus inferioris",
       "name_en": "Lower canine (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower canine.l",
       "path": [
         "Extracranial bones of head",
@@ -8866,7 +8866,7 @@
       "ta2_latin": "Dens caninus inferioris",
       "name_en": "Lower canine (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower canine.r",
       "path": [
         "Extracranial bones of head",
@@ -8878,7 +8878,7 @@
       "ta2_latin": "Dens caninus superioris",
       "name_en": "Upper canine (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper canine.l",
       "path": [
         "Cranium",
@@ -8892,7 +8892,7 @@
       "ta2_latin": "Dens caninus superioris",
       "name_en": "Upper canine (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper canine.r",
       "path": [
         "Cranium",
@@ -8906,7 +8906,7 @@
       "ta2_latin": "Dens incisivus lateralis inferioris",
       "name_en": "Lower lateral incisor (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower lateral incisor.l",
       "path": [
         "Extracranial bones of head",
@@ -8918,7 +8918,7 @@
       "ta2_latin": "Dens incisivus lateralis inferioris",
       "name_en": "Lower lateral incisor (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower lateral incisor.r",
       "path": [
         "Extracranial bones of head",
@@ -8930,7 +8930,7 @@
       "ta2_latin": "Dens incisivus lateralis superioris",
       "name_en": "Upper lateral incisor (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper lateral incisor.l",
       "path": [
         "Cranium",
@@ -8944,7 +8944,7 @@
       "ta2_latin": "Dens incisivus lateralis superioris",
       "name_en": "Upper lateral incisor (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper lateral incisor.r",
       "path": [
         "Cranium",
@@ -8958,7 +8958,7 @@
       "ta2_latin": "Dens incisivus medialis inferioris",
       "name_en": "Lower medial incisor (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower medial incisor.l",
       "path": [
         "Extracranial bones of head",
@@ -8970,7 +8970,7 @@
       "ta2_latin": "Dens incisivus medialis inferioris",
       "name_en": "Lower medial incisor (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower medial incisor.r",
       "path": [
         "Extracranial bones of head",
@@ -8982,7 +8982,7 @@
       "ta2_latin": "Dens incisivus medialis superioris",
       "name_en": "Upper medial incisor (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper medial incisor.l",
       "path": [
         "Cranium",
@@ -8996,7 +8996,7 @@
       "ta2_latin": "Dens incisivus medialis superioris",
       "name_en": "Upper medial incisor (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper medial incisor.r",
       "path": [
         "Cranium",
@@ -9010,7 +9010,7 @@
       "ta2_latin": "Dens molaris primus inferioris",
       "name_en": "Lower first molar tooth (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower first molar tooth.l",
       "path": [
         "Extracranial bones of head",
@@ -9022,7 +9022,7 @@
       "ta2_latin": "Dens molaris primus inferioris",
       "name_en": "Lower first molar tooth (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower first molar tooth.r",
       "path": [
         "Extracranial bones of head",
@@ -9034,7 +9034,7 @@
       "ta2_latin": "Dens molaris primus suprioris",
       "name_en": "Upper first molar tooth (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper first molar tooth.l",
       "path": [
         "Cranium",
@@ -9048,7 +9048,7 @@
       "ta2_latin": "Dens molaris primus suprioris",
       "name_en": "Upper first molar tooth (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper first molar tooth.r",
       "path": [
         "Cranium",
@@ -9062,7 +9062,7 @@
       "ta2_latin": "Dens molaris secundus inferioris",
       "name_en": "Lower second molar tooth (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower second molar tooth.l",
       "path": [
         "Extracranial bones of head",
@@ -9074,7 +9074,7 @@
       "ta2_latin": "Dens molaris secundus inferioris",
       "name_en": "Lower second molar tooth (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower second molar tooth.r",
       "path": [
         "Extracranial bones of head",
@@ -9086,7 +9086,7 @@
       "ta2_latin": "Dens molaris secundus superioris",
       "name_en": "Upper second molar tooth (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper second molar tooth.l",
       "path": [
         "Cranium",
@@ -9100,7 +9100,7 @@
       "ta2_latin": "Dens molaris secundus superioris",
       "name_en": "Upper second molar tooth (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper second molar tooth.r",
       "path": [
         "Cranium",
@@ -9114,7 +9114,7 @@
       "ta2_latin": "Dens premolaris primus inferioris",
       "name_en": "Lower first premolar (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower first premolar.l",
       "path": [
         "Extracranial bones of head",
@@ -9126,7 +9126,7 @@
       "ta2_latin": "Dens premolaris primus inferioris",
       "name_en": "Lower first premolar (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower first premolar.r",
       "path": [
         "Extracranial bones of head",
@@ -9138,7 +9138,7 @@
       "ta2_latin": "Dens premolaris primus superioris",
       "name_en": "Upper first premolar (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper first premolar.l",
       "path": [
         "Cranium",
@@ -9152,7 +9152,7 @@
       "ta2_latin": "Dens premolaris primus superioris",
       "name_en": "Upper first premolar (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper first premolar.r",
       "path": [
         "Cranium",
@@ -9166,7 +9166,7 @@
       "ta2_latin": "Dens premolaris secundus inferioris",
       "name_en": "Lower second premolar (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower second premolar.l",
       "path": [
         "Extracranial bones of head",
@@ -9178,7 +9178,7 @@
       "ta2_latin": "Dens premolaris secundus inferioris",
       "name_en": "Lower second premolar (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lower second premolar.r",
       "path": [
         "Extracranial bones of head",
@@ -9190,7 +9190,7 @@
       "ta2_latin": "Dens premolaris secundus superioris",
       "name_en": "Upper second premolar (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper second premolar.l",
       "path": [
         "Cranium",
@@ -9204,7 +9204,7 @@
       "ta2_latin": "Dens premolaris secundus superioris",
       "name_en": "Upper second premolar (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Upper second premolar.r",
       "path": [
         "Cranium",
@@ -9525,7 +9525,7 @@
       "ta2_latin": "Discus intervertebralis C2-C3",
       "name_en": "Intervertebral disc C2-C3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C2-C3",
       "path": [
         "Vertebral column"
@@ -9536,7 +9536,7 @@
       "ta2_latin": "Discus intervertebralis C3-C4",
       "name_en": "Intervertebral disc C3-C4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C3-C4",
       "path": [
         "Vertebral column"
@@ -9547,7 +9547,7 @@
       "ta2_latin": "Discus intervertebralis C4-C5",
       "name_en": "Intervertebral disc C4-C5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C4-C5",
       "path": [
         "Vertebral column"
@@ -9558,7 +9558,7 @@
       "ta2_latin": "Discus intervertebralis C5-C6",
       "name_en": "Intervertebral disc C5-C6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C5-C6",
       "path": [
         "Vertebral column"
@@ -9569,7 +9569,7 @@
       "ta2_latin": "Discus intervertebralis C6-C7",
       "name_en": "Intervertebral disc C6-C7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C6-C7",
       "path": [
         "Vertebral column"
@@ -9580,7 +9580,7 @@
       "ta2_latin": "Discus intervertebralis C7-T1",
       "name_en": "Intervertebral disc C7-T1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc C7-T1",
       "path": [
         "Vertebral column"
@@ -9591,7 +9591,7 @@
       "ta2_latin": "Discus intervertebralis L1-L2",
       "name_en": "Intervertebral disc L1-L2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc L1-L2",
       "path": [
         "Vertebral column"
@@ -9602,7 +9602,7 @@
       "ta2_latin": "Discus intervertebralis L2-L3",
       "name_en": "Intervertebral disc L2-L3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc L2-L3",
       "path": [
         "Vertebral column"
@@ -9613,7 +9613,7 @@
       "ta2_latin": "Discus intervertebralis L3-L4",
       "name_en": "Intervertebral disc L3-L4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc L3-L4",
       "path": [
         "Vertebral column"
@@ -9624,7 +9624,7 @@
       "ta2_latin": "Discus intervertebralis L4-L5",
       "name_en": "Intervertebral disc L4-L5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc L4-L5",
       "path": [
         "Vertebral column"
@@ -9635,7 +9635,7 @@
       "ta2_latin": "Discus intervertebralis L5-S1",
       "name_en": "Intervertebral disc L5-S1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc L5-S1",
       "path": [
         "Vertebral column"
@@ -9646,7 +9646,7 @@
       "ta2_latin": "Discus intervertebralis T1-T2",
       "name_en": "Intervertebral disc T1-T2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T1-T2",
       "path": [
         "Vertebral column"
@@ -9657,7 +9657,7 @@
       "ta2_latin": "Discus intervertebralis T10-T11",
       "name_en": "Intervertebral disc T10-T11",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T10-T11",
       "path": [
         "Vertebral column"
@@ -9668,7 +9668,7 @@
       "ta2_latin": "Discus intervertebralis T11-T12",
       "name_en": "Intervertebral disc T11-T12",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T11-T12",
       "path": [
         "Vertebral column"
@@ -9679,7 +9679,7 @@
       "ta2_latin": "Discus intervertebralis T12-L1",
       "name_en": "Intervertebral disc T12-L1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T12-L1",
       "path": [
         "Vertebral column"
@@ -9690,7 +9690,7 @@
       "ta2_latin": "Discus intervertebralis T2-T3",
       "name_en": "Intervertebral disc T2-T3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T2-T3",
       "path": [
         "Vertebral column"
@@ -9701,7 +9701,7 @@
       "ta2_latin": "Discus intervertebralis T3-T4",
       "name_en": "Intervertebral disc T3-T4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T3-T4",
       "path": [
         "Vertebral column"
@@ -9712,7 +9712,7 @@
       "ta2_latin": "Discus intervertebralis T4-T5",
       "name_en": "Intervertebral disc T4-T5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T4-T5",
       "path": [
         "Vertebral column"
@@ -9723,7 +9723,7 @@
       "ta2_latin": "Discus intervertebralis T5-T6",
       "name_en": "Intervertebral disc T5-T6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T5-T6",
       "path": [
         "Vertebral column"
@@ -9734,7 +9734,7 @@
       "ta2_latin": "Discus intervertebralis T6-T7",
       "name_en": "Intervertebral disc T6-T7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T6-T7",
       "path": [
         "Vertebral column"
@@ -9745,7 +9745,7 @@
       "ta2_latin": "Discus intervertebralis T7-T8",
       "name_en": "Intervertebral disc T7-T8",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T7-T8",
       "path": [
         "Vertebral column"
@@ -9756,7 +9756,7 @@
       "ta2_latin": "Discus intervertebralis T8-T9",
       "name_en": "Intervertebral disc T8-T9",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T8-T9",
       "path": [
         "Vertebral column"
@@ -9767,7 +9767,7 @@
       "ta2_latin": "Discus intervertebralis T9-T10",
       "name_en": "Intervertebral disc T9-T10",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intervertebral disc T9-T10",
       "path": [
         "Vertebral column"
@@ -10297,7 +10297,7 @@
       "ta2_latin": "Duodecima costa",
       "name_en": "Twelfth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Twelfth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -10312,7 +10312,7 @@
       "ta2_latin": "Duodecima costa",
       "name_en": "Twelfth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Twelfth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -11729,7 +11729,7 @@
       "ta2_latin": "Fibula",
       "name_en": "Fibula (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fibula.l",
       "path": [
         "Bones of lower limb",
@@ -11741,7 +11741,7 @@
       "ta2_latin": "Fibula",
       "name_en": "Fibula (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fibula.r",
       "path": [
         "Bones of lower limb",
@@ -13305,7 +13305,7 @@
       "ta2_latin": "Humerus",
       "name_en": "Humerus (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Humerus.l",
       "path": [
         "Appendicular skeleton"
@@ -13316,7 +13316,7 @@
       "ta2_latin": "Humerus",
       "name_en": "Humerus (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Humerus.r",
       "path": [
         "Appendicular skeleton"
@@ -13406,7 +13406,7 @@
       "ta2_latin": "Incus",
       "name_en": "Incus (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Incus.l",
       "path": [
         "Axial skeleton"
@@ -13417,7 +13417,7 @@
       "ta2_latin": "Incus",
       "name_en": "Incus (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Incus.r",
       "path": [
         "Axial skeleton"
@@ -14170,7 +14170,7 @@
       "ta2_latin": "Ligamenta flava",
       "name_en": "Ligamenta flava",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ligamenta flava",
       "path": [
         "Vertebral column"
@@ -14429,7 +14429,7 @@
       "ta2_latin": "Ligamenta interspinalia",
       "name_en": "Interspinous ligaments",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Interspinous ligaments",
       "path": [
         "Vertebral column"
@@ -14440,7 +14440,7 @@
       "ta2_latin": "Ligamenta intertransversaria",
       "name_en": "Intertransverse ligaments (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intertransverse ligaments.l",
       "path": [
         "Vertebral column"
@@ -14451,7 +14451,7 @@
       "ta2_latin": "Ligamenta intertransversaria",
       "name_en": "Intertransverse ligaments (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intertransverse ligaments.r",
       "path": [
         "Vertebral column"
@@ -15954,7 +15954,7 @@
       "ta2_latin": "Ligamentum intraarticulare capitis costae",
       "name_en": "Intra-articular ligament of head of rib",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intra-articular ligament of head of rib",
       "path": [
         "Vertebral column"
@@ -15965,7 +15965,7 @@
       "ta2_latin": "Ligamentum intraarticulare capitis costae",
       "name_en": "Intra-articular ligament of head of rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intra-articular ligament of head of rib.r",
       "path": [
         "Vertebral column"
@@ -16004,7 +16004,7 @@
       "ta2_latin": "Ligamentum longitudinale anterius",
       "name_en": "Anterior longitudinal ligament",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Anterior longitudinal ligament",
       "path": [
         "Vertebral column"
@@ -16015,7 +16015,7 @@
       "ta2_latin": "Ligamentum longitudinale posterius",
       "name_en": "Posterior longitudinal ligament",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Posterior longitudinal ligament",
       "path": [
         "Vertebral column"
@@ -16346,7 +16346,7 @@
       "ta2_latin": "Ligamentum nuchae",
       "name_en": "Nuchal ligament",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nuchal ligament",
       "path": [
         "Vertebral column"
@@ -16773,7 +16773,7 @@
       "ta2_latin": "Ligamentum radiatum capitis costae",
       "name_en": "Radiate ligament of head of rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Radiate ligament of head of rib.l",
       "path": [
         "Vertebral column"
@@ -16784,7 +16784,7 @@
       "ta2_latin": "Ligamentum radiatum capitis costae",
       "name_en": "Radiate ligament of head of rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Radiate ligament of head of rib.r",
       "path": [
         "Vertebral column"
@@ -18754,7 +18754,7 @@
       "ta2_latin": "Malleus",
       "name_en": "Malleus (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Malleus.l",
       "path": [
         "Axial skeleton"
@@ -18765,7 +18765,7 @@
       "ta2_latin": "Malleus",
       "name_en": "Malleus (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Malleus.r",
       "path": [
         "Axial skeleton"
@@ -18776,7 +18776,7 @@
       "ta2_latin": "Mandibula",
       "name_en": "Mandible",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Mandible",
       "path": [
         "Extracranial bones of head",
@@ -18788,7 +18788,7 @@
       "ta2_latin": "Manubrium sterni",
       "name_en": "Manubrium of sternum",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Manubrium of sternum",
       "path": [
         "Thoracic skeleton",
@@ -18933,7 +18933,7 @@
       "ta2_latin": "Maxilla",
       "name_en": "Maxilla (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Maxilla.l",
       "path": [
         "Cranium",
@@ -18947,7 +18947,7 @@
       "ta2_latin": "Maxilla",
       "name_en": "Maxilla (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Maxilla.r",
       "path": [
         "Cranium",
@@ -28899,7 +28899,7 @@
       "ta2_latin": "Nona costa",
       "name_en": "Ninth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ninth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -28913,7 +28913,7 @@
       "ta2_latin": "Nona costa",
       "name_en": "Ninth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ninth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -29361,7 +29361,7 @@
       "ta2_latin": "Nucleus pulposus C2-C3",
       "name_en": "Nucleus pulposus C2-C3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C2-C3",
       "path": [
         "Vertebral column"
@@ -29372,7 +29372,7 @@
       "ta2_latin": "Nucleus pulposus C3-C4",
       "name_en": "Nucleus pulposus C3-C4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C3-C4",
       "path": [
         "Vertebral column"
@@ -29383,7 +29383,7 @@
       "ta2_latin": "Nucleus pulposus C4-C5",
       "name_en": "Nucleus pulposus C4-C5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C4-C5",
       "path": [
         "Vertebral column"
@@ -29394,7 +29394,7 @@
       "ta2_latin": "Nucleus pulposus C5-C6",
       "name_en": "Nucleus pulposus C5-C6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C5-C6",
       "path": [
         "Vertebral column"
@@ -29405,7 +29405,7 @@
       "ta2_latin": "Nucleus pulposus C6-C7",
       "name_en": "Nucleus pulposus C6-C7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C6-C7",
       "path": [
         "Vertebral column"
@@ -29416,7 +29416,7 @@
       "ta2_latin": "Nucleus pulposus C7-T1",
       "name_en": "Nucleus pulposus C7-T1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus C7-T1",
       "path": [
         "Vertebral column"
@@ -29427,7 +29427,7 @@
       "ta2_latin": "Nucleus pulposus L1-L2",
       "name_en": "Nucleus pulposus L1-L2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus L1-L2",
       "path": [
         "Vertebral column"
@@ -29438,7 +29438,7 @@
       "ta2_latin": "Nucleus pulposus L2-L3",
       "name_en": "Nucleus pulposus L2-L3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus L2-L3",
       "path": [
         "Vertebral column"
@@ -29449,7 +29449,7 @@
       "ta2_latin": "Nucleus pulposus L3-L4",
       "name_en": "Nucleus pulposus L3-L4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus L3-L4",
       "path": [
         "Vertebral column"
@@ -29460,7 +29460,7 @@
       "ta2_latin": "Nucleus pulposus L4-L5",
       "name_en": "Nucleus pulposus L4-L5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus L4-L5",
       "path": [
         "Vertebral column"
@@ -29471,7 +29471,7 @@
       "ta2_latin": "Nucleus pulposus L5-S1",
       "name_en": "Nucleus pulposus L5-S1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus L5-S1",
       "path": [
         "Vertebral column"
@@ -29482,7 +29482,7 @@
       "ta2_latin": "Nucleus pulposus T1-T2",
       "name_en": "Nucleus pulposus T1-T2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T1-T2",
       "path": [
         "Vertebral column"
@@ -29493,7 +29493,7 @@
       "ta2_latin": "Nucleus pulposus T10-T11",
       "name_en": "Nucleus pulposus T10-T11",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T10-T11",
       "path": [
         "Vertebral column"
@@ -29504,7 +29504,7 @@
       "ta2_latin": "Nucleus pulposus T11-T12",
       "name_en": "Nucleus pulposus T11-T12",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T11-T12",
       "path": [
         "Vertebral column"
@@ -29515,7 +29515,7 @@
       "ta2_latin": "Nucleus pulposus T12-L1",
       "name_en": "Nucleus pulposus T12-L1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T12-L1",
       "path": [
         "Vertebral column"
@@ -29526,7 +29526,7 @@
       "ta2_latin": "Nucleus pulposus T2-T3",
       "name_en": "Nucleus pulposus T2-T3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T2-T3",
       "path": [
         "Vertebral column"
@@ -29537,7 +29537,7 @@
       "ta2_latin": "Nucleus pulposus T3-T4",
       "name_en": "Nucleus pulposus T3-T4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T3-T4",
       "path": [
         "Vertebral column"
@@ -29548,7 +29548,7 @@
       "ta2_latin": "Nucleus pulposus T4-T5",
       "name_en": "Nucleus pulposus T4-T5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T4-T5",
       "path": [
         "Vertebral column"
@@ -29559,7 +29559,7 @@
       "ta2_latin": "Nucleus pulposus T5-T6",
       "name_en": "Nucleus pulposus T5-T6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T5-T6",
       "path": [
         "Vertebral column"
@@ -29570,7 +29570,7 @@
       "ta2_latin": "Nucleus pulposus T6-T7",
       "name_en": "Nucleus pulposus T6-T7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T6-T7",
       "path": [
         "Vertebral column"
@@ -29581,7 +29581,7 @@
       "ta2_latin": "Nucleus pulposus T7-T8",
       "name_en": "Nucleus pulposus T7-T8",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T7-T8",
       "path": [
         "Vertebral column"
@@ -29592,7 +29592,7 @@
       "ta2_latin": "Nucleus pulposus T8-T9",
       "name_en": "Nucleus pulposus T8-T9",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T8-T9",
       "path": [
         "Vertebral column"
@@ -29603,7 +29603,7 @@
       "ta2_latin": "Nucleus pulposus T9-T10",
       "name_en": "Nucleus pulposus T9-T10",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nucleus pulposus T9-T10",
       "path": [
         "Vertebral column"
@@ -29822,7 +29822,7 @@
       "ta2_latin": "Octava costa",
       "name_en": "Eighth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Eighth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -29836,7 +29836,7 @@
       "ta2_latin": "Octava costa",
       "name_en": "Eighth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Eighth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -29911,7 +29911,7 @@
       "ta2_latin": "Os capitatum",
       "name_en": "Capitate bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Capitate bone.l",
       "path": [
         "Appendicular skeleton"
@@ -29922,7 +29922,7 @@
       "ta2_latin": "Os capitatum",
       "name_en": "Capitate bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Capitate bone.r",
       "path": [
         "Appendicular skeleton"
@@ -29933,7 +29933,7 @@
       "ta2_latin": "Os coccygis",
       "name_en": "Coccyx",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Coccyx",
       "path": [
         "Axial skeleton"
@@ -29944,7 +29944,7 @@
       "ta2_latin": "Os coxae",
       "name_en": "Hip bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Hip bone.l",
       "path": [
         "Appendicular skeleton"
@@ -29955,7 +29955,7 @@
       "ta2_latin": "Os coxae",
       "name_en": "Hip bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Hip bone.r",
       "path": [
         "Appendicular skeleton"
@@ -29966,7 +29966,7 @@
       "ta2_latin": "Os cuboideum",
       "name_en": "Cuboid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Cuboid bone.l",
       "path": [
         "Bones of lower limb",
@@ -29978,7 +29978,7 @@
       "ta2_latin": "Os cuboideum",
       "name_en": "Cuboid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Cuboid bone.r",
       "path": [
         "Bones of lower limb",
@@ -29990,7 +29990,7 @@
       "ta2_latin": "Os cuneiforme intermedium",
       "name_en": "Intermediate cuneiform bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intermediate cuneiform bone.l",
       "path": [
         "Bones of lower limb",
@@ -30002,7 +30002,7 @@
       "ta2_latin": "Os cuneiforme intermedium",
       "name_en": "Intermediate cuneiform bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Intermediate cuneiform bone.r",
       "path": [
         "Bones of lower limb",
@@ -30014,7 +30014,7 @@
       "ta2_latin": "Os cuneiforme laterale",
       "name_en": "Lateral cuneiform bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lateral cuneiform bone.l",
       "path": [
         "Bones of lower limb",
@@ -30026,7 +30026,7 @@
       "ta2_latin": "Os cuneiforme laterale",
       "name_en": "Lateral cuneiform bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lateral cuneiform bone.r",
       "path": [
         "Bones of lower limb",
@@ -30038,7 +30038,7 @@
       "ta2_latin": "Os cuneiforme mediale",
       "name_en": "Medial cuneiform bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Medial cuneiform bone.l",
       "path": [
         "Bones of lower limb",
@@ -30050,7 +30050,7 @@
       "ta2_latin": "Os cuneiforme mediale",
       "name_en": "Medial cuneiform bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Medial cuneiform bone.r",
       "path": [
         "Bones of lower limb",
@@ -30062,7 +30062,7 @@
       "ta2_latin": "Os ethmoideum",
       "name_en": "Ethmoid bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ethmoid bone",
       "path": [
         "Axial skeleton"
@@ -30073,7 +30073,7 @@
       "ta2_latin": "Os femoris",
       "name_en": "Femur (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Femur.l",
       "path": [
         "Bones of lower limb",
@@ -30085,7 +30085,7 @@
       "ta2_latin": "Os femoris",
       "name_en": "Femur (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Femur.r",
       "path": [
         "Bones of lower limb",
@@ -30097,7 +30097,7 @@
       "ta2_latin": "Os frontale",
       "name_en": "Frontal bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Frontal bone",
       "path": [
         "Axial skeleton"
@@ -30108,7 +30108,7 @@
       "ta2_latin": "Os hamatum",
       "name_en": "Hamate bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Hamate bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30119,7 +30119,7 @@
       "ta2_latin": "Os hamatum",
       "name_en": "Hamate bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Hamate bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30130,7 +30130,7 @@
       "ta2_latin": "Os hyoideum",
       "name_en": "Hyoid bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Hyoid bone",
       "path": [
         "Axial skeleton"
@@ -30141,7 +30141,7 @@
       "ta2_latin": "Os lacrimale",
       "name_en": "Lacrimal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lacrimal bone.l",
       "path": [
         "Axial skeleton"
@@ -30152,7 +30152,7 @@
       "ta2_latin": "Os lacrimale",
       "name_en": "Lacrimal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lacrimal bone.r",
       "path": [
         "Axial skeleton"
@@ -30163,7 +30163,7 @@
       "ta2_latin": "Os lunatum",
       "name_en": "Lunate bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lunate bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30174,7 +30174,7 @@
       "ta2_latin": "Os lunatum",
       "name_en": "Lunate bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lunate bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30185,7 +30185,7 @@
       "ta2_latin": "Os nasale",
       "name_en": "Nasal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nasal bone.l",
       "path": [
         "Axial skeleton"
@@ -30196,7 +30196,7 @@
       "ta2_latin": "Os nasale",
       "name_en": "Nasal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Nasal bone.r",
       "path": [
         "Axial skeleton"
@@ -30207,7 +30207,7 @@
       "ta2_latin": "Os naviculare",
       "name_en": "Navicular bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Navicular bone.l",
       "path": [
         "Bones of lower limb",
@@ -30219,7 +30219,7 @@
       "ta2_latin": "Os naviculare",
       "name_en": "Navicular bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Navicular bone.r",
       "path": [
         "Bones of lower limb",
@@ -30231,7 +30231,7 @@
       "ta2_latin": "Os occipitale",
       "name_en": "Occipital bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Occipital bone",
       "path": [
         "Axial skeleton"
@@ -30242,7 +30242,7 @@
       "ta2_latin": "Os palatinum",
       "name_en": "Palatine bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Palatine bone.l",
       "path": [
         "Axial skeleton"
@@ -30253,7 +30253,7 @@
       "ta2_latin": "Os palatinum",
       "name_en": "Palatine bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Palatine bone.r",
       "path": [
         "Axial skeleton"
@@ -30264,7 +30264,7 @@
       "ta2_latin": "Os parietale",
       "name_en": "Parietal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Parietal bone.l",
       "path": [
         "Axial skeleton"
@@ -30275,7 +30275,7 @@
       "ta2_latin": "Os parietale",
       "name_en": "Parietal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Parietal bone.r",
       "path": [
         "Axial skeleton"
@@ -30286,7 +30286,7 @@
       "ta2_latin": "Os pisiforme",
       "name_en": "Pisiform bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Pisiform bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30297,7 +30297,7 @@
       "ta2_latin": "Os pisiforme",
       "name_en": "Pisiform bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Pisiform bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30308,7 +30308,7 @@
       "ta2_latin": "Os primum metarcapi",
       "name_en": "First metacarpal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First metacarpal bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30319,7 +30319,7 @@
       "ta2_latin": "Os primum metarcapi",
       "name_en": "First metacarpal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First metacarpal bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30330,7 +30330,7 @@
       "ta2_latin": "Os primum metatarsi",
       "name_en": "First metatarsal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First metatarsal bone.l",
       "path": [
         "Bones of lower limb",
@@ -30342,7 +30342,7 @@
       "ta2_latin": "Os primum metatarsi",
       "name_en": "First metatarsal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "First metatarsal bone.r",
       "path": [
         "Bones of lower limb",
@@ -30354,7 +30354,7 @@
       "ta2_latin": "Os quartum metacarpi",
       "name_en": "Fourth metacarpal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth metacarpal bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30365,7 +30365,7 @@
       "ta2_latin": "Os quartum metacarpi",
       "name_en": "Fourth metacarpal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth metacarpal bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30376,7 +30376,7 @@
       "ta2_latin": "Os quatum metatarsi",
       "name_en": "Fourth metatarsal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth metatarsal bone.l",
       "path": [
         "Bones of lower limb",
@@ -30388,7 +30388,7 @@
       "ta2_latin": "Os quatum metatarsi",
       "name_en": "Fourth metatarsal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth metatarsal bone.r",
       "path": [
         "Bones of lower limb",
@@ -30400,7 +30400,7 @@
       "ta2_latin": "Os quintum metacarpi",
       "name_en": "Fifth metacarpal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth metacarpal bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30411,7 +30411,7 @@
       "ta2_latin": "Os quintum metacarpi",
       "name_en": "Fifth metacarpal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth metacarpal bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30422,7 +30422,7 @@
       "ta2_latin": "Os quintum metatarsi",
       "name_en": "Fifth metatarsal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth metatarsal bone.l",
       "path": [
         "Bones of lower limb",
@@ -30434,7 +30434,7 @@
       "ta2_latin": "Os quintum metatarsi",
       "name_en": "Fifth metatarsal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth metatarsal bone.r",
       "path": [
         "Bones of lower limb",
@@ -30446,7 +30446,7 @@
       "ta2_latin": "Os sacrum",
       "name_en": "Sacrum",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sacrum",
       "path": [
         "Axial skeleton"
@@ -30457,7 +30457,7 @@
       "ta2_latin": "Os scaphoideum",
       "name_en": "Scaphoid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Scaphoid bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30468,7 +30468,7 @@
       "ta2_latin": "Os scaphoideum",
       "name_en": "Scaphoid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Scaphoid bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30479,7 +30479,7 @@
       "ta2_latin": "Os secundum metacarpi",
       "name_en": "Second metacarpal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second metacarpal bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30490,7 +30490,7 @@
       "ta2_latin": "Os secundum metacarpi",
       "name_en": "Second metacarpal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second metacarpal bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30501,7 +30501,7 @@
       "ta2_latin": "Os secundum metatarsi",
       "name_en": "Second metatarsal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second metatarsal bone.l",
       "path": [
         "Bones of lower limb",
@@ -30513,7 +30513,7 @@
       "ta2_latin": "Os secundum metatarsi",
       "name_en": "Second metatarsal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Second metatarsal bone.r",
       "path": [
         "Bones of lower limb",
@@ -30525,7 +30525,7 @@
       "ta2_latin": "Os sphenoideum",
       "name_en": "Sphenoid bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sphenoid bone",
       "path": [
         "Axial skeleton"
@@ -30536,7 +30536,7 @@
       "ta2_latin": "Os tali",
       "name_en": "Talus (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Talus.l",
       "path": [
         "Bones of lower limb",
@@ -30548,7 +30548,7 @@
       "ta2_latin": "Os tali",
       "name_en": "Talus (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Talus.r",
       "path": [
         "Bones of lower limb",
@@ -30560,7 +30560,7 @@
       "ta2_latin": "Os temporale",
       "name_en": "Temporal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Temporal bone.l",
       "path": [
         "Axial skeleton"
@@ -30571,7 +30571,7 @@
       "ta2_latin": "Os temporale",
       "name_en": "Temporal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Temporal bone.r",
       "path": [
         "Axial skeleton"
@@ -30582,7 +30582,7 @@
       "ta2_latin": "Os tertium metacarpi",
       "name_en": "Third metacarpal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third metacarpal bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30593,7 +30593,7 @@
       "ta2_latin": "Os tertium metacarpi",
       "name_en": "Third metacarpal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third metacarpal bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30604,7 +30604,7 @@
       "ta2_latin": "Os tertium metatarsi",
       "name_en": "Third metatarsal bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third metatarsal bone.l",
       "path": [
         "Bones of lower limb",
@@ -30616,7 +30616,7 @@
       "ta2_latin": "Os tertium metatarsi",
       "name_en": "Third metatarsal bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third metatarsal bone.r",
       "path": [
         "Bones of lower limb",
@@ -30628,7 +30628,7 @@
       "ta2_latin": "Os trapezium",
       "name_en": "Trapezium bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Trapezium bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30639,7 +30639,7 @@
       "ta2_latin": "Os trapezium",
       "name_en": "Trapezium bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Trapezium bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30650,7 +30650,7 @@
       "ta2_latin": "Os trapezoideum",
       "name_en": "Trapezoid bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Trapezoid bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30661,7 +30661,7 @@
       "ta2_latin": "Os trapezoideum",
       "name_en": "Trapezoid bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Trapezoid bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30672,7 +30672,7 @@
       "ta2_latin": "Os triquetrum",
       "name_en": "Triquetrum bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Triquetrum bone.l",
       "path": [
         "Appendicular skeleton"
@@ -30683,7 +30683,7 @@
       "ta2_latin": "Os triquetrum",
       "name_en": "Triquetrum bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Triquetrum bone.r",
       "path": [
         "Appendicular skeleton"
@@ -30694,7 +30694,7 @@
       "ta2_latin": "Os zygomaticum",
       "name_en": "Zygomatic bone (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Zygomatic bone.l",
       "path": [
         "Axial skeleton"
@@ -30705,7 +30705,7 @@
       "ta2_latin": "Os zygomaticum",
       "name_en": "Zygomatic bone (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Zygomatic bone.r",
       "path": [
         "Axial skeleton"
@@ -30716,7 +30716,7 @@
       "ta2_latin": "Ossa sesamoidea pedis",
       "name_en": "Sesamoid bones of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sesamoid bones of foot.l",
       "path": [
         "Bones of lower limb",
@@ -30728,7 +30728,7 @@
       "ta2_latin": "Ossa sesamoidea pedis",
       "name_en": "Sesamoid bones of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sesamoid bones of foot.r",
       "path": [
         "Bones of lower limb",
@@ -31735,7 +31735,7 @@
       "ta2_latin": "Patella",
       "name_en": "Patella (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Patella.l",
       "path": [
         "Bones of lower limb",
@@ -31747,7 +31747,7 @@
       "ta2_latin": "Patella",
       "name_en": "Patella (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Patella.r",
       "path": [
         "Bones of lower limb",
@@ -31877,7 +31877,7 @@
       "ta2_latin": "Phalanx distalis primum digitorum manus",
       "name_en": "Distal phalanx of first finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of first finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -31888,7 +31888,7 @@
       "ta2_latin": "Phalanx distalis primum digitorum manus",
       "name_en": "Distal phalanx of first finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of first finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -31899,7 +31899,7 @@
       "ta2_latin": "Phalanx distalis primum digitorum pedis",
       "name_en": "Distal phalanx of first finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of first finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -31911,7 +31911,7 @@
       "ta2_latin": "Phalanx distalis primum digitorum pedis",
       "name_en": "Distal phalanx of first finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of first finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -31923,7 +31923,7 @@
       "ta2_latin": "Phalanx distalis quartum digitorum manus",
       "name_en": "Distal phalanx of fourth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fourth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -31934,7 +31934,7 @@
       "ta2_latin": "Phalanx distalis quartum digitorum manus",
       "name_en": "Distal phalanx of fourth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fourth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -31945,7 +31945,7 @@
       "ta2_latin": "Phalanx distalis quartum digitorum pedis",
       "name_en": "Distal phalanx of fourth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fourth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -31957,7 +31957,7 @@
       "ta2_latin": "Phalanx distalis quartum digitorum pedis",
       "name_en": "Distal phalanx of fourth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fourth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -31969,7 +31969,7 @@
       "ta2_latin": "Phalanx distalis quintum digitorum manus",
       "name_en": "Distal phalanx of fifth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fifth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -31980,7 +31980,7 @@
       "ta2_latin": "Phalanx distalis quintum digitorum manus",
       "name_en": "Distal phalanx of fifth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fifth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -31991,7 +31991,7 @@
       "ta2_latin": "Phalanx distalis quintum digitorum pedis",
       "name_en": "Distal phalanx of fifth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fifth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32003,7 +32003,7 @@
       "ta2_latin": "Phalanx distalis quintum digitorum pedis",
       "name_en": "Distal phalanx of fifth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of fifth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32015,7 +32015,7 @@
       "ta2_latin": "Phalanx distalis secundum digitorum manus",
       "name_en": "Distal phalanx of second finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of second finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32026,7 +32026,7 @@
       "ta2_latin": "Phalanx distalis secundum digitorum manus",
       "name_en": "Distal phalanx of second finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of second finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32037,7 +32037,7 @@
       "ta2_latin": "Phalanx distalis secundum digitorum pedis",
       "name_en": "Distal phalanx of second finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of second finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32049,7 +32049,7 @@
       "ta2_latin": "Phalanx distalis secundum digitorum pedis",
       "name_en": "Distal phalanx of second finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of second finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32061,7 +32061,7 @@
       "ta2_latin": "Phalanx distalis tertium digitorum manus",
       "name_en": "Distal phalanx of third finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of third finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32072,7 +32072,7 @@
       "ta2_latin": "Phalanx distalis tertium digitorum manus",
       "name_en": "Distal phalanx of third finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of third finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32083,7 +32083,7 @@
       "ta2_latin": "Phalanx distalis tertium digitorum pedis",
       "name_en": "Distal phalanx of third finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of third finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32095,7 +32095,7 @@
       "ta2_latin": "Phalanx distalis tertium digitorum pedis",
       "name_en": "Distal phalanx of third finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Distal phalanx of third finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32107,7 +32107,7 @@
       "ta2_latin": "Phalanx media quartum digitorum manus",
       "name_en": "Middle phalanx of fourth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fourth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32118,7 +32118,7 @@
       "ta2_latin": "Phalanx media quartum digitorum manus",
       "name_en": "Middle phalanx of fourth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fourth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32129,7 +32129,7 @@
       "ta2_latin": "Phalanx media quartum digitorum pedis",
       "name_en": "Middle phalanx of fourth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fourth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32141,7 +32141,7 @@
       "ta2_latin": "Phalanx media quartum digitorum pedis",
       "name_en": "Middle phalanx of fourth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fourth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32153,7 +32153,7 @@
       "ta2_latin": "Phalanx media quintum digitorum manus",
       "name_en": "Middle phalanx of fifth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fifth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32164,7 +32164,7 @@
       "ta2_latin": "Phalanx media quintum digitorum manus",
       "name_en": "Middle phalanx of fifth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fifth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32175,7 +32175,7 @@
       "ta2_latin": "Phalanx media quintum digitorum pedis",
       "name_en": "Middle phalanx of fifth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fifth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32187,7 +32187,7 @@
       "ta2_latin": "Phalanx media quintum digitorum pedis",
       "name_en": "Middle phalanx of fifth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of fifth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32199,7 +32199,7 @@
       "ta2_latin": "Phalanx media scundum digitorum manus",
       "name_en": "Middle phalanx of second finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of second finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32210,7 +32210,7 @@
       "ta2_latin": "Phalanx media scundum digitorum manus",
       "name_en": "Middle phalanx of second finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of second finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32221,7 +32221,7 @@
       "ta2_latin": "Phalanx media secundum digitorum pedis",
       "name_en": "Middle phalanx of second finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of second finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32233,7 +32233,7 @@
       "ta2_latin": "Phalanx media secundum digitorum pedis",
       "name_en": "Middle phalanx of second finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of second finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32245,7 +32245,7 @@
       "ta2_latin": "Phalanx media tertium digitorum manus",
       "name_en": "Middle phalanx of third finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of third finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32256,7 +32256,7 @@
       "ta2_latin": "Phalanx media tertium digitorum manus",
       "name_en": "Middle phalanx of third finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of third finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32267,7 +32267,7 @@
       "ta2_latin": "Phalanx media tertium digitorum pedis",
       "name_en": "Middle phalanx of third finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of third finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32279,7 +32279,7 @@
       "ta2_latin": "Phalanx media tertium digitorum pedis",
       "name_en": "Middle phalanx of third finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Middle phalanx of third finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32291,7 +32291,7 @@
       "ta2_latin": "Phalanx proximalis primum digitorum manus",
       "name_en": "Proximal phalanx of first finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of first finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32302,7 +32302,7 @@
       "ta2_latin": "Phalanx proximalis primum digitorum manus",
       "name_en": "Proximal phalanx of first finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of first finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32313,7 +32313,7 @@
       "ta2_latin": "Phalanx proximalis primum digitorum pedis",
       "name_en": "Proximal phalanx of first finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of first finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32325,7 +32325,7 @@
       "ta2_latin": "Phalanx proximalis primum digitorum pedis",
       "name_en": "Proximal phalanx of first finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of first finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32337,7 +32337,7 @@
       "ta2_latin": "Phalanx proximalis quartum digitorum manus",
       "name_en": "Proximal phalanx of fourth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fourth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32348,7 +32348,7 @@
       "ta2_latin": "Phalanx proximalis quartum digitorum manus",
       "name_en": "Proximal phalanx of fourth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fourth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32359,7 +32359,7 @@
       "ta2_latin": "Phalanx proximalis quartum digitorum pedis",
       "name_en": "Proximal phalanx of fourth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fourth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32371,7 +32371,7 @@
       "ta2_latin": "Phalanx proximalis quartum digitorum pedis",
       "name_en": "Proximal phalanx of fourth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fourth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32383,7 +32383,7 @@
       "ta2_latin": "Phalanx proximalis quintum digitorum manus",
       "name_en": "Proximal phalanx of fifth finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fifth finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32394,7 +32394,7 @@
       "ta2_latin": "Phalanx proximalis quintum digitorum manus",
       "name_en": "Proximal phalanx of fifth finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fifth finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32405,7 +32405,7 @@
       "ta2_latin": "Phalanx proximalis quintum digitorum pedis",
       "name_en": "Proximal phalanx of fifth finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fifth finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32417,7 +32417,7 @@
       "ta2_latin": "Phalanx proximalis quintum digitorum pedis",
       "name_en": "Proximal phalanx of fifth finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of fifth finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32429,7 +32429,7 @@
       "ta2_latin": "Phalanx proximalis secundum digitorum manus",
       "name_en": "Proximal phalanx of second finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of second finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32440,7 +32440,7 @@
       "ta2_latin": "Phalanx proximalis secundum digitorum manus",
       "name_en": "Proximal phalanx of second finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of second finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32451,7 +32451,7 @@
       "ta2_latin": "Phalanx proximalis secundum digitorum pedis",
       "name_en": "Proximal phalanx of second finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of second finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32463,7 +32463,7 @@
       "ta2_latin": "Phalanx proximalis secundum digitorum pedis",
       "name_en": "Proximal phalanx of second finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of second finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32475,7 +32475,7 @@
       "ta2_latin": "Phalanx proximalis tertium digitorum manus",
       "name_en": "Proximal phalanx of third finger of hand (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of third finger of hand.l",
       "path": [
         "Appendicular skeleton"
@@ -32486,7 +32486,7 @@
       "ta2_latin": "Phalanx proximalis tertium digitorum manus",
       "name_en": "Proximal phalanx of third finger of hand (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of third finger of hand.r",
       "path": [
         "Appendicular skeleton"
@@ -32497,7 +32497,7 @@
       "ta2_latin": "Phalanx proximalis tertium digitorum pedis",
       "name_en": "Proximal phalanx of third finger of foot (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of third finger of foot.l",
       "path": [
         "Bones of lower limb",
@@ -32509,7 +32509,7 @@
       "ta2_latin": "Phalanx proximalis tertium digitorum pedis",
       "name_en": "Proximal phalanx of third finger of foot (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Proximal phalanx of third finger of foot.r",
       "path": [
         "Bones of lower limb",
@@ -32820,7 +32820,7 @@
       "ta2_latin": "Processus lateralis cartilaginis septi nasi",
       "name_en": "Lateral process of nasal septal cartilage (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lateral process of nasal septal cartilage.l",
       "path": [
         "Axial skeleton"
@@ -32831,7 +32831,7 @@
       "ta2_latin": "Processus lateralis cartilaginis septi nasi",
       "name_en": "Lateral process of nasal septal cartilage (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Lateral process of nasal septal cartilage.r",
       "path": [
         "Axial skeleton"
@@ -32854,7 +32854,7 @@
       "ta2_latin": "Processus xiphoideus",
       "name_en": "Xiphoid process",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Xiphoid process",
       "path": [
         "Thoracic skeleton",
@@ -33074,7 +33074,7 @@
       "ta2_latin": "Quarta costa",
       "name_en": "Fourth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -33087,7 +33087,7 @@
       "ta2_latin": "Quarta costa",
       "name_en": "Fourth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fourth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -33100,7 +33100,7 @@
       "ta2_latin": "Quinta costa",
       "name_en": "Fifth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -33113,7 +33113,7 @@
       "ta2_latin": "Quinta costa",
       "name_en": "Fifth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Fifth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -33154,7 +33154,7 @@
       "ta2_latin": "Radius",
       "name_en": "Radius (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Radius.l",
       "path": [
         "Appendicular skeleton"
@@ -33165,7 +33165,7 @@
       "ta2_latin": "Radius",
       "name_en": "Radius (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Radius.r",
       "path": [
         "Appendicular skeleton"
@@ -36834,7 +36834,7 @@
       "ta2_latin": "Scapula",
       "name_en": "Scapula (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Scapula.l",
       "path": [
         "Bones of upper limb",
@@ -36846,7 +36846,7 @@
       "ta2_latin": "Scapula",
       "name_en": "Scapula (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Scapula.r",
       "path": [
         "Bones of upper limb",
@@ -37018,7 +37018,7 @@
       "ta2_latin": "Septima costa",
       "name_en": "Seventh rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Seventh rib.l",
       "path": [
         "Thoracic skeleton",
@@ -37031,7 +37031,7 @@
       "ta2_latin": "Septima costa",
       "name_en": "Seventh rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Seventh rib.r",
       "path": [
         "Thoracic skeleton",
@@ -37212,7 +37212,7 @@
       "ta2_latin": "Sexta costa",
       "name_en": "Sixth rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sixth rib.l",
       "path": [
         "Thoracic skeleton",
@@ -37225,7 +37225,7 @@
       "ta2_latin": "Sexta costa",
       "name_en": "Sixth rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sixth rib.r",
       "path": [
         "Thoracic skeleton",
@@ -37305,7 +37305,7 @@
       "ta2_latin": "Sinus ossis frontalis",
       "name_en": "Sinus of frontal bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sinus of frontal bone",
       "path": [
         "Axial skeleton"
@@ -37316,7 +37316,7 @@
       "ta2_latin": "Sinus ossis sphenoidei",
       "name_en": "Sinus of sphenoid bone",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sinus of sphenoid bone",
       "path": [
         "Axial skeleton"
@@ -37470,7 +37470,7 @@
       "ta2_latin": "Stapes",
       "name_en": "Stapes (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Stapes.l",
       "path": [
         "Axial skeleton"
@@ -37481,7 +37481,7 @@
       "ta2_latin": "Stapes",
       "name_en": "Stapes (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Stapes.r",
       "path": [
         "Axial skeleton"
@@ -38288,7 +38288,7 @@
       "ta2_latin": "Symphysis Sacrococcygea",
       "name_en": "Sacrococcygeal symphysis",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Sacrococcygeal symphysis",
       "path": [
         "Vertebral column"
@@ -38572,7 +38572,7 @@
       "ta2_latin": "Tertia costa",
       "name_en": "Third rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third rib.l",
       "path": [
         "Thoracic skeleton",
@@ -38585,7 +38585,7 @@
       "ta2_latin": "Tertia costa",
       "name_en": "Third rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Third rib.r",
       "path": [
         "Thoracic skeleton",
@@ -38646,7 +38646,7 @@
       "ta2_latin": "Tibia",
       "name_en": "Tibia (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Tibia.l",
       "path": [
         "Bones of lower limb",
@@ -38658,7 +38658,7 @@
       "ta2_latin": "Tibia",
       "name_en": "Tibia (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Tibia.r",
       "path": [
         "Bones of lower limb",
@@ -39457,7 +39457,7 @@
       "ta2_latin": "Ulna",
       "name_en": "Ulna (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ulna.l",
       "path": [
         "Appendicular skeleton"
@@ -39468,7 +39468,7 @@
       "ta2_latin": "Ulna",
       "name_en": "Ulna (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Ulna.r",
       "path": [
         "Appendicular skeleton"
@@ -39501,7 +39501,7 @@
       "ta2_latin": "Undecima costa",
       "name_en": "Eleventh rib (left)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Eleventh rib.l",
       "path": [
         "Thoracic skeleton",
@@ -39516,7 +39516,7 @@
       "ta2_latin": "Undecima costa",
       "name_en": "Eleventh rib (right)",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Eleventh rib.r",
       "path": [
         "Thoracic skeleton",
@@ -42371,7 +42371,7 @@
       "ta2_latin": "Vertebra cervicalis III",
       "name_en": "Vertebra C3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra C3",
       "path": [
         "Vertebral column",
@@ -42384,7 +42384,7 @@
       "ta2_latin": "Vertebra cervicalis IV",
       "name_en": "Vertebra C4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra C4",
       "path": [
         "Vertebral column",
@@ -42397,7 +42397,7 @@
       "ta2_latin": "Vertebra cervicalis V",
       "name_en": "Vertebra C5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra C5",
       "path": [
         "Vertebral column",
@@ -42410,7 +42410,7 @@
       "ta2_latin": "Vertebra cervicalis VI",
       "name_en": "Vertebra C6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra C6",
       "path": [
         "Vertebral column",
@@ -42423,7 +42423,7 @@
       "ta2_latin": "Vertebra cervicalis VII",
       "name_en": "Vertebra C7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra C7",
       "path": [
         "Vertebral column",
@@ -42436,7 +42436,7 @@
       "ta2_latin": "Vertebra lumborum I",
       "name_en": "Vertebra L1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra L1",
       "path": [
         "Vertebral column",
@@ -42449,7 +42449,7 @@
       "ta2_latin": "Vertebra lumborum II",
       "name_en": "Vertebra L2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra L2",
       "path": [
         "Vertebral column",
@@ -42462,7 +42462,7 @@
       "ta2_latin": "Vertebra lumborum III",
       "name_en": "Vertebra L3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra L3",
       "path": [
         "Vertebral column",
@@ -42475,7 +42475,7 @@
       "ta2_latin": "Vertebra lumborum IV",
       "name_en": "Vertebra L4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra L4",
       "path": [
         "Vertebral column",
@@ -42488,7 +42488,7 @@
       "ta2_latin": "Vertebra lumborum V",
       "name_en": "Vertebra L5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra L5",
       "path": [
         "Vertebral column",
@@ -42501,7 +42501,7 @@
       "ta2_latin": "Vertebra thoracis I",
       "name_en": "Vertebra T1",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T1",
       "path": [
         "Vertebral column",
@@ -42514,7 +42514,7 @@
       "ta2_latin": "Vertebra thoracis II",
       "name_en": "Vertebra T2",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T2",
       "path": [
         "Vertebral column",
@@ -42527,7 +42527,7 @@
       "ta2_latin": "Vertebra thoracis III",
       "name_en": "Vertebra T3",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T3",
       "path": [
         "Vertebral column",
@@ -42540,7 +42540,7 @@
       "ta2_latin": "Vertebra thoracis IV",
       "name_en": "Vertebra T4",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T4",
       "path": [
         "Vertebral column",
@@ -42553,7 +42553,7 @@
       "ta2_latin": "Vertebra thoracis IX",
       "name_en": "Vertebra T9",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T9",
       "path": [
         "Vertebral column",
@@ -42566,7 +42566,7 @@
       "ta2_latin": "Vertebra thoracis V",
       "name_en": "Vertebra T5",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T5",
       "path": [
         "Vertebral column",
@@ -42579,7 +42579,7 @@
       "ta2_latin": "Vertebra thoracis VI",
       "name_en": "Vertebra T6",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T6",
       "path": [
         "Vertebral column",
@@ -42592,7 +42592,7 @@
       "ta2_latin": "Vertebra thoracis VII",
       "name_en": "Vertebra T7",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T7",
       "path": [
         "Vertebral column",
@@ -42605,7 +42605,7 @@
       "ta2_latin": "Vertebra thoracis VIII",
       "name_en": "Vertebra T8",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T8",
       "path": [
         "Vertebral column",
@@ -42618,7 +42618,7 @@
       "ta2_latin": "Vertebra thoracis X",
       "name_en": "Vertebra T10",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T10",
       "path": [
         "Vertebral column",
@@ -42631,7 +42631,7 @@
       "ta2_latin": "Vertebra thoracis XI",
       "name_en": "Vertebra T11",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T11",
       "path": [
         "Vertebral column",
@@ -42644,7 +42644,7 @@
       "ta2_latin": "Vertebra thoracis XII",
       "name_en": "Vertebra T12",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vertebra T12",
       "path": [
         "Vertebral column",
@@ -42709,7 +42709,7 @@
       "ta2_latin": "Vomer",
       "name_en": "Vomer",
       "system": "skeletal",
-      "mesh_file": "skeletal_male.glb",
+      "mesh_file": "skeletal_male_uncompressed.glb",
       "node": "Vomer",
       "path": [
         "Axial skeleton"
